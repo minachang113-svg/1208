@@ -8,7 +8,9 @@
 
 ## Render 部署
 
-此專案可作為 Render Static Site 部署，Publish Directory 設為 `.`，無 Build Command。亦可使用倉庫中的 `render.yaml` Blueprint 設定。
+若 Render Web Service 的 Environment 設為 Docker，專案根目錄的 `Dockerfile` 會以 Nginx 提供靜態頁面，並監聽 Render 使用的 `PORT` 預設值 `10000`。`nginx.conf` 設定 UTF-8 與靜態路由。
+
+若改用 Render Static Site，Publish Directory 設為 `.`、不需 Build Command；也可使用倉庫中的 `render.yaml` Blueprint。Docker 與 Static Site 請擇一部署方式。
 
 ## 資料與轉寫說明
 
